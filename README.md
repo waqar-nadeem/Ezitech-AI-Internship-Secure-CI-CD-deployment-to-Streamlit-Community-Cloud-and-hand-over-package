@@ -6,13 +6,6 @@
 **Technology:** Artificial Intelligence  
 **Level:** Advanced  
 
-[![CI](https://github.com/YOUR-USERNAME/YOUR-REPO/actions/workflows/deploy.yml/badge.svg)](https://github.com/YOUR-USERNAME/YOUR-REPO/actions/workflows/deploy.yml)
-
-**Live app:** `https://YOUR-APP-NAME.streamlit.app`  
-*(Replace with your actual Streamlit Community Cloud URL after deployment)*
-
----
-
 ## Overview
 
 CargoLink Logistics needs a fast way for drivers and coordinators to turn voice notes into confirmed logistics actions. This Streamlit application provides an end-to-end pipeline:
