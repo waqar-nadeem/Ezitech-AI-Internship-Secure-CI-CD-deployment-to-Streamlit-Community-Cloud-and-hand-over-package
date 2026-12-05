@@ -8,7 +8,7 @@
 
 [![CI](https://github.com/waqar-nadeem/Ezitech-AI-Internship-Secure-CI-CD-deployment-to-Streamlit-Community-Cloud-and-hand-over-package/actions/workflows/deploy.yml/badge.svg)](https://github.com/waqar-nadeem/Ezitech-AI-Internship-Secure-CI-CD-deployment-to-Streamlit-Community-Cloud-and-hand-over-package/actions/workflows/deploy.yml)
 
-**Live App:** [https://YOUR-REAL-URL.streamlit.app](https://ezitech.streamlit.app)
+**Live App:** [https://ezitech.streamlit.app]
 
 ## Overview
 
