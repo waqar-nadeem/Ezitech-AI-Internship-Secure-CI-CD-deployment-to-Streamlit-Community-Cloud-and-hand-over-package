@@ -6,6 +6,10 @@
 **Technology:** Artificial Intelligence  
 **Level:** Advanced  
 
+[![CI](https://github.com/waqar-nadeem/Ezitech-AI-Internship-Secure-CI-CD-deployment-to-Streamlit-Community-Cloud-and-hand-over-package/actions/workflows/deploy.yml/badge.svg)](https://github.com/waqar-nadeem/Ezitech-AI-Internship-Secure-CI-CD-deployment-to-Streamlit-Community-Cloud-and-hand-over-package/actions/workflows/deploy.yml)
+
+**Live App:** [https://YOUR-REAL-URL.streamlit.app](https://ezitech.streamlit.app)
+
 ## Overview
 
 CargoLink Logistics needs a fast way for drivers and coordinators to turn voice notes into confirmed logistics actions. This Streamlit application provides an end-to-end pipeline:
